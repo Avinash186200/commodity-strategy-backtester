@@ -2,6 +2,11 @@
 
 [![CI](https://github.com/Avinash186200/commodity-strategy-backtester/actions/workflows/ci.yml/badge.svg)](https://github.com/Avinash186200/commodity-strategy-backtester/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+## Watch
+
+- Video walkthrough: [Data Leakage, Walk-Forward Validation, Purging and Embargo](https://youtu.be/QTZUTdkPCxQ)
+- Video walkthrough: [Combinatorial Purged CV, Deflated Sharpe and PBO Explained](https://youtu.be/6KIUmIWWHMQ)
+
 ## What problem this solves
 
 A trading rule usually has settings to choose, such as a lookback length. If you choose them by looking at the whole price history, the backtest flatters you. This repo chooses them the way you would have to in real time: once a month, using only the past, and then it records how the choice did in the following month.
